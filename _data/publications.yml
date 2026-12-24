@@ -13,7 +13,7 @@
     - { label: "PDF", url: "https://arxiv.org/pdf/2609.16450" }
 
 - title: "Assessing the Use of Automatic Speech Recognition and Large Language Models for Individuals with Language Impairments"
-  authors: "Gelei Xu, Haoxinran Yu, Lixuan Wei, Yuxuan Liu, Dancheng Liu, Chenhui Xu, Jiajie Li, Ahmed Abbasi, Jinjun Xiong, Xiufan Yu, Zhi Zheng, Yiyu Shi, Ruiyang Qin"
+  authors: "Gelei Xu*, Haoxinran Yu*, Lixuan Wei, Yuxuan Liu, Dancheng Liu, Chenhui Xu, Jiajie Li, Ahmed Abbasi, Jinjun Xiong, Xiufan Yu, Zhi Zheng, Yiyu Shi, Ruiyang Qin"
   venue: "Nature Communications"
   venue_full: "Nature Communications, 2026"
   year: 2026

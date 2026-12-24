@@ -253,6 +253,17 @@ time { font-variant-numeric: tabular-nums; }
 .news strong { font-weight: 600; }
 .news a { color: var(--accent); }
 .news a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.news__item { display: flex; align-items: flex-start; gap: 12px; }
+.news__icon {
+  flex: none; display: grid; place-items: center;
+  width: 28px; height: 28px; margin-top: -1px;
+  font-size: 14px; line-height: 1;
+  background: hsl(var(--h, 350) 85% 55% / .12);
+  border: 1px solid hsl(var(--h, 350) 85% 55% / .22);
+  border-radius: 50%;
+  transition: transform .3s cubic-bezier(.3,1.6,.5,1);
+}
+.news li:hover .news__icon { transform: scale(1.15) rotate(-8deg); }
 
 /* ---------- Publications ---------- */
 .pubs { display: grid; gap: 20px; }

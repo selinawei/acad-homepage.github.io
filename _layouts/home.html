@@ -95,7 +95,7 @@
     <h2 class="section__title reveal"><span class="section__num">01</span>News</h2>
     <ul class="news">
       {% for n in site.data.news %}
-      <li class="reveal"><time>{{ n.date }}</time><span>{{ n.text }}</span></li>
+      <li class="reveal"><time>{{ n.date }}</time><span class="news__item">{% if n.icon %}<span class="news__icon" style="--h: {{ n.hue | default: 350 }}" aria-hidden="true">{{ n.icon }}</span>{% endif %}<span>{{ n.text }}</span></span></li>
       {% endfor %}
     </ul>
   </section>
