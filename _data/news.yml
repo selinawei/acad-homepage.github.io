@@ -1,5 +1,8 @@
 # Newest first. `text` accepts inline HTML.
 
+- date: "2026.12"
+  text: "<strong>Early-Bird Decoding</strong> accepted at <strong>ICLR 2027</strong>."
+
 - date: "2026.09"
   text: "<strong>Early-Bird Decoding</strong> is out on <a href=\"https://arxiv.org/abs/2609.16450\">arXiv</a>."
 
